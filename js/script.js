@@ -14,12 +14,16 @@ const WHATSAPP_NUMBER = "5514997683037";
 const WHATSAPP_MESSAGE =
   "Olá! Gostaria de um orçamento de mesas e cadeiras para um evento em Ourinhos.";
 
-// Perfil do Instagram usado na faixa "Conheça nosso trabalho".
-// Troque pelo perfil real da Madri Locação.
+// Redes sociais usadas na faixa "Conheça nosso trabalho".
 const INSTAGRAM_URL = "https://www.instagram.com/madri_locacao";
+const FACEBOOK_URL = "https://www.facebook.com/share/1HZMcxD2Fs/";
 
 document.querySelectorAll(".js-instagram").forEach(function (link) {
   link.href = INSTAGRAM_URL;
+});
+
+document.querySelectorAll(".js-facebook").forEach(function (link) {
+  link.href = FACEBOOK_URL;
 });
 
 // Aplica o número e a mensagem em todos os botões do site.
