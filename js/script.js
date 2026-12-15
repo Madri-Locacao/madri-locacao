@@ -16,7 +16,7 @@ const WHATSAPP_MESSAGE =
 
 // Perfil do Instagram usado na faixa "Conheça nosso trabalho".
 // Troque pelo perfil real da Madri Locação.
-const INSTAGRAM_URL = "https://instagram.com/madrilocacao";
+const INSTAGRAM_URL = "https://www.instagram.com/madri_locacao";
 
 document.querySelectorAll(".js-instagram").forEach(function (link) {
   link.href = INSTAGRAM_URL;
