@@ -12,7 +12,7 @@ const WHATSAPP_NUMBER = "5514996431620";
 
 // Mensagem que já aparece escrita na conversa.
 const WHATSAPP_MESSAGE =
-  "Olá! Gostaria de um orçamento de mesas e cadeiras para um evento em Ourinhos.";
+  "Olá! Gostaria de um orçamento de mesas, cadeiras e toalhas para um evento em Ourinhos.";
 
 // Redes sociais usadas na faixa "Conheça nosso trabalho".
 const INSTAGRAM_URL = "https://www.instagram.com/madri_locacao";
