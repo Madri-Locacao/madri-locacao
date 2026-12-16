@@ -8,7 +8,7 @@
 // Formato: 55 (Brasil) + 14 (DDD de Ourinhos) + número.
 // Exemplo: "5514999998888" (sem espaços, parênteses ou traços).
 // ------------------------------------------------------------
-const WHATSAPP_NUMBER = "5514997683037";
+const WHATSAPP_NUMBER = "5514996431620";
 
 // Mensagem que já aparece escrita na conversa.
 const WHATSAPP_MESSAGE =
